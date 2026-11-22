@@ -67,7 +67,7 @@ b, strong { font-weight: 700; }
 
 .app-shell { min-height: 100vh; min-height: 100svh; }
 .sidebar { position: fixed; inset: 0 auto 0 0; z-index: 20; width: var(--sidebar-width); display: flex; flex-direction: column; background: var(--sidebar); border-right: 1px solid var(--line); padding: 33px 16px 32px; overflow-y: auto; }
-.brand, .wordmark { font: 500 28px/1.2 var(--font-heading); color: var(--ink); text-decoration: none; letter-spacing: normal; }
+.brand, .wordmark { font: 500 26px/1.2 var(--font-heading); color: var(--ink); text-decoration: none; letter-spacing: normal; }
 .brand { display: block; margin: 0 19px 27px; }
 .brand span, .wordmark span { display: block; }
 .brand-accent, .brand span:last-child, .wordmark span:last-child { color: var(--green); }

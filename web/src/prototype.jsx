@@ -250,7 +250,7 @@ function App() {
   return <>
     <div className="app" data-page={page} data-tab={tab}>
       <aside className="sidebar" aria-label="Основная навигация">
-        <a className="brand" href="#" onClick={event => { event.preventDefault(); go('home'); }} aria-label="uzniki’s project, все проверки"><span>uzniki’s</span><span className="brand-accent">project</span></a>
+        <a className="brand" href="#" onClick={event => { event.preventDefault(); go('home'); }} aria-label="Фундамент, все проверки"><span>Фундамент</span></a>
         <nav className="prototype-nav">
           <button className={'nav' + (page === 'home' ? ' active' : '')} aria-current={page === 'home' ? 'page' : undefined} onClick={() => go('home')}><span className="identity-icon identity-icon--layers" aria-hidden="true"/><span>Все проверки</span></button>
           <button className={'nav' + (active ? ' active' : '')} aria-current={active ? 'page' : undefined} onClick={() => selected ? go('case', 'overview') : go('home')}><span className="identity-icon identity-icon--home" aria-hidden="true"/><span>Рабочая область</span></button>
